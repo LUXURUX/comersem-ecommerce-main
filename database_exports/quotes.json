@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "69a0cf0ba48771bece2c627d",
+    "user_id": "69a0cf08a48771bece2c627a",
+    "items": [
+      {
+        "product_id": "9d9bff10-4733-4f8f-8541-c144643c256b",
+        "product_name": "Test Product for Quote",
+        "quantity": 5
+      }
+    ],
+    "message": "Need bulk pricing for restaurant chain",
+    "status": "pending",
+    "created_at": "2026-02-26T22:54:03.506000",
+    "updated_at": "2026-02-26T22:54:03.506000"
+  }
+]

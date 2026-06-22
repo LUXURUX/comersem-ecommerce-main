@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "69a0cf0aa48771bece2c627b",
+    "user_id": "69a0cf08a48771bece2c627a",
+    "items": [],
+    "updated_at": "2026-02-26T22:54:02.664000"
+  },
+  {
+    "_id": "69a0cf7ca48771bece2c627f",
+    "user_id": "69a0ce11a5a345bb29637609",
+    "items": [
+      {
+        "product_id": "9d9bff10-4733-4f8f-8541-c144643c256b",
+        "quantity": 1,
+        "price": 15999.0
+      }
+    ],
+    "updated_at": "2026-02-26T22:55:56.168000"
+  }
+]

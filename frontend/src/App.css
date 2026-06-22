@@ -1,0 +1,4 @@
+/* Main app styles - using Tailwind utility classes */
+.App {
+  min-height: 100vh;
+}

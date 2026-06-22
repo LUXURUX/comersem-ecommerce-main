@@ -1,0 +1,13 @@
+{
+  "exported_at": "2026-02-27T00:58:10.854700",
+  "database_name": "comersem_db",
+  "collections_exported": [
+    "products",
+    "users",
+    "orders",
+    "quotes",
+    "carts",
+    "payments"
+  ],
+  "export_version": "1.0"
+}

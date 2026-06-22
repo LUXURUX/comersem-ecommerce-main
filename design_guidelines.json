@@ -1,0 +1,141 @@
+{
+  "project_name": "Comersem E-commerce",
+  "design_philosophy": {
+    "identity": "Industrial Premium",
+    "vibe": "Trustworthy, Robust, Clean, Engineered",
+    "inspiration": "Huawei Consumer Mexico (Clean, Wide, Product-Focused)",
+    "core_principles": [
+      "Product is Hero: High-quality imagery with minimal noise around it.",
+      "Industrial White: Use pure white (#FFFFFF) and cool greys to mimic the sterile, clean environment of commercial refrigeration.",
+      "Corporate Navy: Use Deep Navy (#002B49) for authority, replacing Huawei's black/red.",
+      "Tech Blue Accent: Use Electric Blue (#007AFF) sparingly for 'active' states and 'cold' indicators.",
+      "Wide & Breathable: Maximize screen real estate. Avoid boxed layouts where possible."
+    ]
+  },
+  "typography": {
+    "font_family_primary": "Manrope, sans-serif",
+    "font_family_secondary": "Plus Jakarta Sans, sans-serif",
+    "usage_rules": [
+      "Headings: Manrope, weights 600-800. Tracking tight (-0.02em).",
+      "Body: Manrope, weight 400-500. Relaxed line-height (1.6).",
+      "Prices/Numbers: Manrope, Tabular nums for data."
+    ],
+    "install_command": "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#002B49",
+        "foreground": "#FFFFFF",
+        "hover": "#001F35"
+      },
+      "secondary": {
+        "DEFAULT": "#F5F7FA",
+        "foreground": "#002B49",
+        "border": "#E2E8F0"
+      },
+      "accent": {
+        "DEFAULT": "#007AFF",
+        "foreground": "#FFFFFF",
+        "soft": "#E6F2FF"
+      },
+      "background": {
+        "DEFAULT": "#FFFFFF",
+        "subtle": "#F8FAFC"
+      },
+      "text": {
+        "main": "#0F172A",
+        "muted": "#64748B",
+        "light": "#94A3B8"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to right, rgba(0,43,73,0.9) 0%, rgba(0,43,73,0.4) 100%)",
+      "metal_sheen": "linear-gradient(135deg, #F5F7FA 0%, #FFFFFF 50%, #E2E8F0 100%)"
+    }
+  },
+  "spacing_and_layout": {
+    "container_max": "1600px",
+    "section_padding": "py-20 md:py-32",
+    "grid_gap": "gap-8 md:gap-12",
+    "radius": {
+      "default": "0.75rem",
+      "button": "9999px",
+      "card": "1rem"
+    },
+    "shadows": {
+      "card": "0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)",
+      "card_hover": "0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)",
+      "float": "0 25px 50px -12px rgba(0, 43, 73, 0.15)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#002B49] text-white hover:bg-[#001F35] rounded-full px-8 py-6 text-sm font-semibold tracking-wide shadow-lg hover:shadow-xl transition-all duration-300",
+      "secondary": "bg-white text-[#002B49] border border-[#E2E8F0] hover:border-[#002B49] rounded-full px-8 py-6 text-sm font-semibold transition-all duration-300",
+      "ghost": "text-[#002B49] hover:bg-[#F5F7FA] rounded-full px-6 py-4 font-medium"
+    },
+    "cards": {
+      "product": "group relative bg-white rounded-2xl border border-transparent hover:border-[#E2E8F0] hover:shadow-2xl transition-all duration-500 overflow-hidden",
+      "feature": "bg-[#F5F7FA] p-8 rounded-2xl border border-transparent hover:bg-white hover:shadow-lg transition-all duration-300"
+    },
+    "inputs": {
+      "style": "bg-white border-[#E2E8F0] focus:border-[#002B49] focus:ring-1 focus:ring-[#002B49] rounded-lg h-12 px-4 transition-all duration-200"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-[#E2E8F0] h-20",
+      "link": "text-[#0F172A] hover:text-[#007AFF] font-medium transition-colors duration-200"
+    }
+  },
+  "image_assets": {
+    "hero_banners": [
+      {
+        "url": "https://images.unsplash.com/photo-1758998256408-ab2c9fbec19b?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Modern commercial kitchen refrigeration",
+        "position": "Hero Main"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1746343365753-5ddd9f7f3994?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Stainless steel professional equipment",
+        "position": "Hero Secondary"
+      }
+    ],
+    "products": {
+      "vertical_coolers": "https://images.unsplash.com/photo-1769867967096-e31141e37d49?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "ice_machines": "https://images.unsplash.com/photo-1716450044819-0f50b1aa672e?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "meat_cases": "https://images.pexels.com/photos/11733649/pexels-photo-11733649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "industrial_generic": "https://images.unsplash.com/photo-1571769562670-f1080680566b?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "ui_enhancements": {
+    "glassmorphism": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm",
+    "animations": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-300",
+      "fade_in": "animate-in fade-in duration-700",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500"
+    }
+  },
+  "instructions_to_main_agent": [
+    "INSTALL: framer-motion (yarn add framer-motion) for premium interactions if not present.",
+    "MODIFY: tailwind.config.js to include the custom colors (primary: #002B49, accent: #007AFF) and extend borderRadius.",
+    "LAYOUT: Use a 'Container' component that maxes out at 1600px but keeps content centered.",
+    "HEADER: Create a sticky header that mimics Huawei: Logo Left, Centered Nav Links, Right Icons (Search, Cart, Profile).",
+    "HERO: Use the 'Tetris' grid or Full-width Banner. Text overlay must be readable (use gradients defined).",
+    "PRODUCTS: Display products in a grid. On hover, show 'Quick Add' or 'Get Quote' button.",
+    "FONTS: Import Manrope in index.css and apply it to 'body'.",
+    "ADMIN: Keep the admin panel cleaner/denser (Mode B from spacing strategy).",
+    "CRITICAL": "Do NOT use generic blue. Use the defined Navy (#002B49)."
+  ],
+  "universal_guidelines": [
+    "Avoid AI slop: No random gradients, no centered text for everything.",
+    "Dark colors look good when used independently without gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects for floating elements.",
+    "All interactive elements MUST include data-testid attributes."
+  ]
+}
