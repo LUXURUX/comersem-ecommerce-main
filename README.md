@@ -81,12 +81,7 @@ sudo supervisorctl restart frontend
 sudo supervisorctl status
 ```
 
-## 👥 Usuarios de Prueba
 
-### Administrador
-- Email: `admin@comersem.com.mx`
-- Password: `admin123`
-- Acceso al panel de administración en `/admin`
 
 ## 🔑 Integración con MercadoPago
 
