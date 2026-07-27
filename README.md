@@ -64,9 +64,7 @@ cd /app/backend
 python seed_db.py
 ```
 
-Esto creará:
-- 8 productos de ejemplo
-- Usuario admin: `admin@comersem.com.mx` / `admin123`
+
 
 ## 🚀 Ejecución
 
