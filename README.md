@@ -35,18 +35,7 @@ E-commerce completo para refrigeración comercial inspirado en el diseño de Hua
 ### 1. Variables de Entorno
 
 #### Backend (.env)
-```env
-MONGO_URL="mongodb://localhost:27017"
-DB_NAME="comersem_db"
-CORS_ORIGINS="*"
-JWT_SECRET="comersem_secret_key_change_in_production"
-JWT_ALGORITHM="HS256"
-JWT_EXPIRATION_HOURS=24
 
-# MercadoPago - Obtén tus credenciales en: https://www.mercadopago.com.mx/developers/panel
-MERCADOPAGO_ACCESS_TOKEN="TEST-YOUR-ACCESS-TOKEN"
-MERCADOPAGO_PUBLIC_KEY="TEST-YOUR-PUBLIC-KEY"
-```
 
 #### Frontend (.env)
 ```env
@@ -222,6 +211,4 @@ Para probar pagos en modo sandbox:
    - Implementa caché
    - Optimiza SEO
 
----
 
-**Desarrollado con Emergent AI** 🚀
